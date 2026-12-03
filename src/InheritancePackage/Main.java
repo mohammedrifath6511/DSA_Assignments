@@ -1,0 +1,11 @@
+package InheritancePackage;
+
+public class Main {
+	
+	public static void main(String[] args) {
+		
+		Engine engine = new Deisel();
+		engine.display();
+
+	}
+}
